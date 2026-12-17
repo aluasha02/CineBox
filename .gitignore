@@ -1,0 +1,8 @@
+# пароль от базы не публикуем
+db.properties
+
+# сборка и настройки IDE
+target/
+.idea/
+*.iml
+out/

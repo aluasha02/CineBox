@@ -1,0 +1,3 @@
+url=jdbc:postgresql://localhost:5432/cinebox
+user=postgres
+password=ВАШ_ПАРОЛЬ
